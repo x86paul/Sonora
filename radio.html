@@ -4,11 +4,47 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Radio</title>
+    <title>Radio - Sonora</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+    <script src="js/tracks.js" defer></script>
+    <script src="js/script.js" defer></script>
 </head>
 
 <body>
-    <h1>Radio</h1>
+    <nav>
+        <div class="logo">Sonora</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="radio.html">Radio</a></li>
+            <li><a href="brodcast.html">Live Brodcast</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section id="radio-player">
+            <h1>Now Playing</h1>
+            <div class="mode-switcher">
+                <button id="btn-ambient" type="button">Ambient</button>
+                <button id="btn-jam" type="button">Jam</button>
+            </div>
+            <div class="track-info">
+                <h2 id="track-title">Select a mode to start</h2>
+                <p id="track-artist">-</p>
+                <p id="track-license">
+                    license: <a id="track-source" href="#" target="_blank" rel="noopener noreferrer">-</a>
+                </p>
+            </div>
+            <audio id="audio-player" controls></audio>
+            <div class="controls">
+                <button id="btn-prev" type="button">Previous</button>
+                <button id="btn-play" type="button">Play</button>
+                <button id="btn-next" type="button">Next</button>
+            </div>
+        </section>
+    </main>
 </body>
 
 </html>
